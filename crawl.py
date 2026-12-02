@@ -22,20 +22,20 @@ ETF_LIST = [
     {"id": "e03", "code": "0167A0", "name": "SOL AI반도체TOP2플러스",                   "cat": "kr_idx", "qty": 294,  "avg_price": 26695, "myield": 0.0},
     {"id": "e04", "code": "229200", "name": "KODEX 코스닥150",                          "cat": "kr_idx", "qty": 240,  "avg_price": 19587, "myield": 0.0},
 
-    {"id": "e06", "code": "476800", "name": "KODEX 한국부동산리츠인프라",               "cat": "kr_div", "qty": 1703, "avg_price": 4404,  "myield": 0.72},
-    {"id": "e07", "code": "498400", "name": "KODEX 200타겟위클리커버드콜",              "cat": "kr_div", "qty": 2771, "avg_price": 21627, "myield": 1.14},
-    {"id": "e08", "code": "498410", "name": "KODEX 금융고배당TOP10타겟위클리커버드콜", "cat": "kr_div", "qty": 2326, "avg_price": 12476, "myield": 1.26},
-    {"id": "e09", "code": "0219E0", "name": "KODEX 200커버드콜액티브",                  "cat": "kr_div", "qty": 1572, "avg_price": 8430,  "myield": 0.0},
+    {"id": "e06", "code": "476800", "name": "KODEX 한국부동산리츠인프라",               "cat": "kr_div", "qty": 2608, "avg_price": 4308,  "myield": 1.55},
+    {"id": "e07", "code": "498400", "name": "KODEX 200타겟위클리커버드콜",              "cat": "kr_div", "qty": 2815, "avg_price": 21511, "myield": 1.7},
+    {"id": "e08", "code": "498410", "name": "KODEX 금융고배당TOP10타겟위클리커버드콜", "cat": "kr_div", "qty": 2330, "avg_price": 12402, "myield": 1.27},
+    {"id": "e09", "code": "0219E0", "name": "KODEX 200커버드콜액티브",                  "cat": "kr_div", "qty": 2653, "avg_price": 7473,  "myield": 1.89},
 
-    {"id": "e11", "code": "314250", "name": "KODEX 미국빅테크10(H)",                   "cat": "us_idx", "qty": 151,  "avg_price": 40229, "myield": 0.0},
-    {"id": "e12", "code": "360750", "name": "TIGER 미국S&P500",                        "cat": "us_idx", "qty": 247,  "avg_price": 25712, "myield": 0.0},
+    {"id": "e11", "code": "314250", "name": "KODEX 미국빅테크10(H)",                   "cat": "us_idx", "qty": 178,  "avg_price": 59727, "myield": 0.0},
+    {"id": "e12", "code": "360750", "name": "TIGER 미국S&P500",                        "cat": "us_idx", "qty": 412,  "avg_price": 25284, "myield": 0.0},
 
-    {"id": "e13", "code": "441640", "name": "KODEX 미국배당커버드콜액티브",             "cat": "us_div", "qty": 3720, "avg_price": 12802, "myield": 0.73},
+    {"id": "e13", "code": "441640", "name": "KODEX 미국배당커버드콜액티브",             "cat": "us_div", "qty": 4320, "avg_price": 12422, "myield": 0.77},
     {"id": "e14", "code": "458730", "name": "TIGER 미국배당다우존스",                  "cat": "us_div", "qty": 637,  "avg_price": 15055, "myield": 0.23},
-    {"id": "e15", "code": "494300", "name": "KODEX 미국나스닥100데일리커버드콜OTM",    "cat": "us_div", "qty": 3704, "avg_price": 10196, "myield": 1.66},
-    {"id": "e16", "code": "481060", "name": "KODEX 미국30년국채타겟커버드콜(합성H)",   "cat": "us_div", "qty": 552,  "avg_price": 7170,  "myield": 1.1},
-    {"id": "e17", "code": "483280", "name": "KODEX 미국AI테크TOP10타겟커버드콜",       "cat": "us_div", "qty": 387,  "avg_price": 10163, "myield": 1.2},
-    # e05(RISE 현대차고정피지컬AI), e10(KODEX 미국AI광통신네트워크)는 전량 매도되어 목록에서 제외
+    {"id": "e15", "code": "494300", "name": "KODEX 미국나스닥100데일리커버드콜OTM",    "cat": "us_div", "qty": 1609, "avg_price": 10596, "myield": 1.69},
+    {"id": "e16", "code": "481060", "name": "KODEX 미국30년국채타겟커버드콜(합성H)",   "cat": "us_div", "qty": 552,  "avg_price": 7793,  "myield": 1.0},
+    {"id": "e17", "code": "483280", "name": "KODEX 미국AI테크TOP10타겟커버드콜",       "cat": "us_div", "qty": 646,  "avg_price": 10066, "myield": 1.2},
+    # 제외(전량 매도): e05 RISE 현대차고정피지컬AI, e10 KODEX 미국AI광통신네트워크
 ]
 
 # ── 네이버금융 크롤링 ──────────────────────────────────────────
