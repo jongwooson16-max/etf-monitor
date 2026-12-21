@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 15:51 KST",
+  "updated": "2026-12-22 03:36 KST",
   "total": 15,
   "success": 15,
   "etfs": [
@@ -20,7 +20,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 0
     },
@@ -41,7 +41,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 0
     },
@@ -62,7 +62,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 0
     },
@@ -83,7 +83,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 0
     },
@@ -104,7 +104,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 659377
     },
@@ -125,7 +125,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 7517964
     },
@@ -146,7 +146,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 3999556
     },
@@ -167,7 +167,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 297090
     },
@@ -188,7 +188,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 0
     },
@@ -203,13 +203,13 @@
       "price": "24230",
       "chg": "1.85",
       "chg_dir": "up",
-      "nav": "24143.0",
+      "nav": "24141.0",
       "aum": "209480",
       "w52_high": "",
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 0
     },
@@ -230,7 +230,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 4093831
     },
@@ -245,13 +245,13 @@
       "price": "14465",
       "chg": "0.42",
       "chg_dir": "up",
-      "nav": "14512.0",
+      "nav": "14511.0",
       "aum": "45442",
       "w52_high": "",
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 262495
     },
@@ -266,13 +266,13 @@
       "price": "7605",
       "chg": "1.54",
       "chg_dir": "up",
-      "nav": "7569.0",
+      "nav": "7568.0",
       "aum": "9255",
       "w52_high": "",
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 6634814
     },
@@ -293,7 +293,7 @@
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 530705
     },
@@ -308,13 +308,13 @@
       "price": "9815",
       "chg": "4.25",
       "chg_dir": "up",
-      "nav": "9685.0",
+      "nav": "9684.0",
       "aum": "3789",
       "w52_high": "",
       "w52_low": "",
       "per": "",
       "pbr": "",
-      "updated": "2026-12-21 15:51 KST",
+      "updated": "2026-12-22 03:36 KST",
       "fetch_ok": true,
       "cum_dist": 658188
     }
